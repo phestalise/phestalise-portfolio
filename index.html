@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paulo Estalise · Analista de Dados e Desenvolvedor</title>
+  <meta name="description" content="Portfólio de Paulo Estalise: automação com Python, SQL e Databricks, dashboards em Power BI, Salesforce e desenvolvimento web e mobile.">
+  <meta property="og:title" content="Paulo Estalise · Portfólio">
+  <meta property="og:description" content="Dados, automação e desenvolvimento web e mobile.">
+  <meta property="og:image" content="assets/foto.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#inicio" class="nav__brand">
+        <strong>Paulo Estalise</strong>
+       
+      </a>
+
+      <nav class="nav__menu" id="navMenu" aria-label="Menu principal">
+        <ul class="nav__links">
+          <li><a href="#sobre" data-spy>Sobre</a></li>
+          <li><a href="#experiencia" data-spy>Experiência</a></li>
+          <li><a href="#projetos" data-spy>Projetos</a></li>
+          <li><a href="#contato" data-spy>Contato</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a href="https://www.linkedin.com/in/paulo-henrique-estalise-a2324a271" target="_blank" rel="noopener" class="nav__icon" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" class="fill"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+          </a>
+          <a href="https://github.com/phestalise" target="_blank" rel="noopener" class="nav__icon" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" class="fill"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+          </a>
+        </div>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="tag">Analista de Dados · Desenvolvedor</p>
+          <h1>Olá, sou <span>Paulo Estalise.</span></h1>
+          <p class="hero__lead">Automatizo processos e transformo dados em decisões de negócio. Hoje atuo no Bradesco com Python, SQL, Databricks, Power BI e Salesforce, e desenvolvo aplicações web e mobile.</p>
+          <div class="hero__cta">
+            <a href="#projetos" class="btn btn--blue">Ver projetos</a>
+          </div>
+          <div class="hero__social">
+            <a href="https://www.linkedin.com/in/paulo-henrique-estalise-a2324a271" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" class="fill"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+            </a>
+            <a href="https://github.com/phestalise" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" class="fill"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+            </a>
+            <a href="mailto:phestalise@gmail.com" aria-label="E-mail">
+              <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__photo">
+          <div class="hero__photo-bg" aria-hidden="true"></div>
+          <img src="assets/foto.jpg" alt="Paulo Estalise" width="460" height="460">
+        </div>
+      </div>
+    </section>
+
+    <!-- FAIXA DE NÚMEROS -->
+    <section class="band">
+      <div class="container band__inner">
+        <div class="band__item">
+          <strong>200h+</strong>
+          <span>horas economizadas com automação</span>
+        </div>
+        <div class="band__item">
+          <strong>30+</strong>
+          <span>repositórios publicados no GitHub</span>
+        </div>
+        <div class="band__item">
+          <strong>FIAP</strong>
+          <span>Análise e Desenvolvimento de Sistemas</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section" id="sobre">
+      <div class="container about">
+        <div class="about__text">
+          <p class="eyebrow">Sobre mim</p>
+          <h2>Tecnologia com visão de negócio</h2>
+          <p>Sou formado em Análise e Desenvolvimento de Sistemas pela FIAP e atuo no Bradesco, na área de ofertas em canais para clientes PJ. Automatizo rotinas, construo dashboards comerciais e ajudo a definir as métricas do Cockpit PJ, ferramenta em Salesforce usada pelos gerentes.</p>
+          <p>Antes da tecnologia, trabalhei com vendas e e-commerce. Essa experiência me ensinou a começar pelo problema do cliente e pelo resultado esperado.</p>
+        </div>
+
+        <div class="skills">
+          <div class="skill">
+            <h3>Dados e automação</h3>
+            <p>Python · SQL · Databricks</p>
+          </div>
+          <div class="skill">
+            <h3>BI e visualização</h3>
+            <p>Power BI · Dashboards · KPIs</p>
+          </div>
+          <div class="skill">
+            <h3>CRM</h3>
+            <p>Salesforce · Capacitação de usuários</p>
+          </div>
+          <div class="skill">
+            <h3>Desenvolvimento</h3>
+            <p>JavaScript · TypeScript · React Native · Git</p>
+          </div>
+          <div class="skill">
+            <h3>Ferramentas</h3>
+            <p>Excel · Word · PowerPoint</p>
+          </div>
+          <div class="skill">
+            <h3>Idiomas</h3>
+            <p>Português nativo · Inglês intermediário</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIÊNCIA -->
+    <section class="section section--gray" id="experiencia">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Trajetória</p>
+          <h2>Experiência profissional</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="job">
+            <div class="job__head">
+              <div>
+                <h3>Bradesco</h3>
+                <p class="job__role">Ofertas em Canais · Clientes PJ</p>
+              </div>
+              <span class="job__date job__date--current">Nov 2025 – atual</span>
+            </div>
+            <ul>
+              <li>Automação de processos e rotinas com Python e SQL no Databricks, gerando <strong>mais de 200 horas</strong> de economia operacional.</li>
+              <li>Construção de dashboards de conversão e indicadores comerciais em Power BI para apoiar a tomada de decisão.</li>
+              <li>Análise de dados, definição de métricas e sugestões de layout para o Cockpit PJ, ferramenta em Salesforce para o tratamento das ações comerciais dos gerentes.</li>
+              <li>Capacitação da rede de gerentes PJ no uso do Salesforce, ampliando a adoção da plataforma.</li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <div class="job__head">
+              <div>
+                <h3>Yes Tech</h3>
+                <p class="job__role">Vendedor · E-commerce</p>
+              </div>
+              <span class="job__date">Jan 2023 – Dez 2024</span>
+            </div>
+            <ul>
+              <li>Vendas de produtos de informática e tecnologia por e-commerce.</li>
+              <li>Gestão de transações online e melhoria contínua da experiência do cliente.</li>
+              <li>Participação em estratégias de marketing digital para aumentar vendas e fidelização.</li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <div class="job__head">
+              <div>
+                <h3>FIAP</h3>
+                <p class="job__role">Análise e Desenvolvimento de Sistemas</p>
+              </div>
+              <span class="job__date">Concluído</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <p class="eyebrow">Portfólio</p>
+            <h2>Projetos</h2>
+          </div>
+          <a href="https://github.com/phestalise?tab=repositories" target="_blank" rel="noopener" class="link-arrow">Ver todos no GitHub →</a>
+        </div>
+
+        <article class="feature">
+          <a class="feature__img" href="https://gestao-financeira-self-mu.vercel.app" target="_blank" rel="noopener">
+            <img src="assets/projetos/meu-dinheiro.jpg" alt="Tela inicial do Meu Dinheiro" loading="lazy">
+          </a>
+          <div class="feature__body">
+            <p class="card__cat">Web · Inteligência artificial</p>
+            <h3>Meu Dinheiro</h3>
+            <p>Controle financeiro pessoal com IA. O usuário registra gastos em linguagem natural ("gastei 40 no mercado") e a IA organiza, categoriza e explica o mês. Inclui orçamento e um assistente financeiro.</p>
+            <ul class="chips"><li>Next.js</li><li>TypeScript</li><li>Firestore</li><li>Gemini</li></ul>
+            <div class="card__links">
+              <a href="https://gestao-financeira-self-mu.vercel.app" target="_blank" rel="noopener" class="btn btn--blue btn--sm">Acessar site</a>
+              <a href="https://github.com/phestalise/gestao-financeira" target="_blank" rel="noopener" class="btn btn--outline btn--sm">Código</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="cards">
+
+          <article class="card">
+            <a class="card__img" href="https://estal-tech.vercel.app" target="_blank" rel="noopener"><img src="assets/projetos/estaltech.jpg" alt="Site EstalTech" loading="lazy"></a>
+            <div class="card__body">
+              <p class="card__cat">Web · Vitrine</p>
+              <h3>EstalTech</h3>
+              <p>Site e catálogo de uma loja de produtos Apple, com parcelamento e troca de aparelho usado.</p>
+              <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <div class="card__links">
+                <a href="https://estal-tech.vercel.app" target="_blank" rel="noopener">Site ↗</a>
+                <a href="https://github.com/phestalise/EstalTech" target="_blank" rel="noopener">Código ↗</a>
+              </div>
+            </div>
+          </article>
+
+
+          <article class="card">
+            <a class="card__img" href="https://github.com/phestalise/rota_leve" target="_blank" rel="noopener"><img src="assets/projetos/rota-leve.jpg" alt="App Rota Leve" loading="lazy"></a>
+            <div class="card__body">
+              <p class="card__cat">Mobile · Global Solution FIAP</p>
+              <h3>Rota Leve</h3>
+              <p>Nota de acessibilidade para rotas de transporte público, pensada para gestantes, idosos e cadeirantes.</p>
+              <ul class="chips"><li>React Native</li><li>Expo</li><li>TypeScript</li></ul>
+              <div class="card__links">
+                <a href="https://github.com/phestalise/rota_leve" target="_blank" rel="noopener">Código ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <a class="card__img" href="https://challenge-clyvo-next.vercel.app" target="_blank" rel="noopener"><img src="assets/projetos/clyvo.jpg" alt="Projeto Clyvo Vet" loading="lazy"></a>
+            <div class="card__body">
+              <p class="card__cat">Mobile · Challenge FIAP · Equipe</p>
+              <h3>Clyvo Vet</h3>
+              <p>App para tutores acompanharem vacinas, medicamentos e consultas dos pets, com API .NET e Oracle.</p>
+              <ul class="chips"><li>React Native</li><li>TypeScript</li><li>.NET</li></ul>
+              <div class="card__links">
+                <a href="https://challenge-clyvo-next.vercel.app" target="_blank" rel="noopener">Site ↗</a>
+                <a href="https://github.com/phestalise/challenge-front-clyvo" target="_blank" rel="noopener">Código ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <a class="card__img" href="https://github.com/phestalise/global-solution-mobile" target="_blank" rel="noopener"><img src="assets/projetos/agrotech.jpg" alt="App AstroFarm" loading="lazy"></a>
+            <div class="card__body">
+              <p class="card__cat">Mobile + API · Global Solution FIAP · Equipe</p>
+              <h3>AstroFarm</h3>
+              <p>Monitoramento agrícola com dados de satélite, sensores e clima, e uma API em contêineres no Azure.</p>
+              <ul class="chips"><li>React Native</li><li>C# .NET</li><li>Azure</li></ul>
+              <div class="card__links">
+                <a href="https://github.com/phestalise/global-solution-mobile" target="_blank" rel="noopener">App ↗</a>
+                <a href="https://github.com/phestalise/astrofarm-api" target="_blank" rel="noopener">API ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contact" id="contato">
+      <div class="container contact__inner">
+        <div>
+          <h2>Vamos conversar?</h2>
+        </div>
+        <div class="contact__actions">
+          <a href="mailto:phestalise@gmail.com" class="btn btn--blue"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>E-mail</a>
+          <a href="https://www.linkedin.com/in/paulo-henrique-estalise-a2324a271" target="_blank" rel="noopener" class="btn btn--outline">LinkedIn</a>
+          <a href="https://github.com/phestalise" target="_blank" rel="noopener" class="btn btn--outline">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© 2026 Paulo Estalise</span>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    const nav = document.getElementById("nav");
+    const toggle = document.getElementById("navToggle");
+    toggle.addEventListener("click", () => {
+      const open = nav.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", open);
+    });
+    document.querySelectorAll("#navMenu a").forEach((a) => a.addEventListener("click", () => {
+      nav.classList.remove("is-open");
+      toggle.setAttribute("aria-expanded", false);
+    }));
+    window.addEventListener("scroll", () => nav.classList.toggle("is-scrolled", scrollY > 10), { passive: true });
+
+    // destaca no menu a seção que está na tela
+    const links = [...document.querySelectorAll("[data-spy]")];
+    const spy = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        links.forEach((l) => l.classList.toggle("is-active", l.getAttribute("href") === "#" + e.target.id));
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    links.forEach((l) => spy.observe(document.querySelector(l.getAttribute("href"))));
+  </script>
+</body>
+</html>
